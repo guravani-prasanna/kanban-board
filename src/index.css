@@ -1,0 +1,97 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+body {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #1f2a44, #283e63);
+  display: flex;
+  justify-content: center;
+}
+
+.app-container {
+  width: 100%;
+  max-width: 1200px;
+  padding: 40px;
+  color: white;
+}
+
+.title {
+  text-align: center;
+  margin-bottom: 30px;
+  font-size: 36px;
+  font-weight: 600;
+}
+
+/* Input Section */
+.input-section {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+  margin-bottom: 40px;
+}
+
+.input-section input {
+  padding: 12px;
+  width: 300px;
+  border-radius: 8px;
+  border: none;
+  outline: none;
+  background: white;
+  color: black;
+}
+
+.input-section button {
+  padding: 12px 20px;
+  border-radius: 8px;
+  border: none;
+  cursor: pointer;
+  background: #185a9d;
+  /* Solid color instead of gradient */
+  color: white;
+  font-weight: 500;
+  transition: 0.3s;
+}
+
+.input-section button:hover {
+  opacity: 0.85;
+}
+
+/* Board */
+.board {
+  display: flex;
+  gap: 35px;
+  justify-content: center;
+}
+
+/* Columns */
+.column {
+  flex: 1;
+  max-width: 350px;
+  padding: 25px;
+  border-radius: 20px;
+  background: white;
+  /* Solid white */
+  color: black;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+}
+
+.column h2 {
+  text-align: center;
+  margin-bottom: 20px;
+  padding: 12px;
+  border-radius: 15px;
+  background: #f0f0f0;
+  /* Light gray instead of gradient */
+  color: black;
+}
+
+/* Remove Gradient Headers */
+.todo h2,
+.progress h2,
+.done h2 {
+  background: #f0f0f0;
+}
